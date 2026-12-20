@@ -11,10 +11,10 @@
 const CONFIG = {
 
   // Dayy of the month being celebrated (1–31)
-  day: 5,
+  day: 19,
 
   // The birthday person's name, shown on the memory wall and letter
-  name: "SHIVANI",
+  name: "SHREYAJIT",
 
   // The letter message. Use \n for line breaks.
   message:
@@ -24,20 +24,20 @@ I hope there are countless little moments that make you smile, people who make y
 
 And more than anything, I hope you never forget how special you are.
 
-Happy Birthday ♡`,
+Happy Birthday Shrey ♡`,
 
   // Nine memory-wall photos. Leave src empty ("") for a soft
   // placeholder card, or point it at an image URL / base64 string.
   photos:[
-    { src:"", caption:"first memory" },
-    { src:"", caption:"that day" },
-    { src:"", caption:"favourite" },
-    { src:"", caption:"together" },
-    { src:"", caption:"good days" },
-    { src:"", caption:"always" },
-    { src:"", caption:"laughter" },
-    { src:"", caption:"forever" },
-    { src:"", caption:"us" }
+    { src:"C:\Users\Shelly Devi\Downloads\shrey1.jpg", caption:"first memory" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey2.jpg", caption:"that day" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey3.jpg", caption:"favourite" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey4.jpg", caption:"together" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey5.jpg", caption:"good days" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey6.jpg", caption:"always" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey7.jpg", caption:"laughter" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey8.jpg", caption:"forever" },
+    { src:"C:\Users\Shelly Devi\Downloads\shrey9.jpg", caption:"us" }
   ],
 
   // Little floating words shown on the final surprise screen
